@@ -8,6 +8,7 @@
 
 import QtQuick
 import QtQuick.Layouts
+import QtQuick.Controls as QQC2
 
 import org.kde.kirigami as Kirigami
 
@@ -27,15 +28,17 @@ Faces.SensorFace {
     contentItem: ColumnLayout {
         spacing: 0
 
-        Kirigami.Heading {
+        QQC2.Label {
             id: heading
             Layout.fillWidth: true
             horizontalAlignment: Text.AlignRight
             elide: Text.ElideRight
             text: root.controller.title
             visible: root.controller.showTitle && text.length > 0
-            level: 2
+            color: Kirigami.Theme.textColor
             font.bold: true
+            font.weight: Font.Bold
+            font.pointSize: Kirigami.Theme.defaultFont.pointSize * 1.15
             TextMetrics {
                 id: titleMetrics
                 font: heading.font
