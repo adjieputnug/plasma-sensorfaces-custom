@@ -36,6 +36,7 @@ Faces.SensorFace {
             text: root.controller.title
             visible: root.controller.showTitle && text.length > 0
             level: 2
+            font.bold: true
             TextMetrics {
                 id: titleMetrics
                 font: heading.font
